@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Carbon Footprint Awareness Workshop",
+    "date": "2025-05-10",
+    "location": "Colombo, Sri Lanka",
+    "description": "A workshop to educate the public on reducing their carbon footprint."
+  },
+  {
+    "id": 2,
+    "title": "Eco-Friendly Festival",
+    "date": "2025-06-15",
+    "location": "Kandy, Sri Lanka",
+    "description": "A festival promoting sustainable practices and eco-friendly living."
+  },
+  {
+    "id": 3,
+    "title": "Green Energy Conference",
+    "date": "2025-07-20",
+    "location": "Galle, Sri Lanka",
+    "description": "A conference discussing the future of green energy in Sri Lanka."
+  },
+  {
+    "id": 4,
+    "title": "Sustainable Living Expo",
+    "date": "2025-08-25",
+    "location": "Kottawa, Sri Lanka",
+    "description": "An expo showcasing sustainable living products and practices."
+  },
+  {
+    "id": 5,
+    "title": "Climate Action Rally",
+    "date": "2025-09-30",
+    "location": "Homagama, Sri Lanka",
+    "description": "A rally to raise awareness and promote action on climate change."
+  },
+  {
+    "id": 6,
+    "title": "Renewable Energy Workshop",
+    "date": "2025-10-15",
+    "location": "Kadawatha, Sri Lanka",
+    "description": "A workshop focused on renewable energy solutions and technologies."
+  }
+]
